@@ -41,13 +41,13 @@ Add a screenshot of the application here.
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/MohammedHamzaPr/MyCard/edit.git
 ```
 
 2. Navigate to the project folder
 
 ```bash
-cd project-name
+cd MyCard
 ```
 
 3. Install dependencies
